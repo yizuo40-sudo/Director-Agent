@@ -1,0 +1,26 @@
+{
+  "fixture_classification": "synthetic compatibility fixture; no historical or user-specific evidence copied",
+  "project_revision": 317,
+  "project_snapshot_sha256": "867afeaae05b952d761dbde6954b448c4ac00009009704e6dbc777b64763709c",
+  "project_state_source": "synthetic test fixture only",
+  "recorded_at": "2026-01-01T00:00:00Z",
+  "freshness_note": "synthetic test data; no current host state asserted",
+  "scope_note": "synthetic scope; 未重新测量; no media processed",
+  "source_file": "synthetic fixture payload",
+  "binding": {
+    "source_sha": "270c0d536da1e328c882cda409fc95a131d86851b817f538836313cad3b9ed03",
+    "shot_id": "SC3-04",
+    "script_version": "synthetic-script-v1",
+    "board_version": "synthetic-board-v1",
+    "predicate_id": "synthetic-inspection-v1",
+    "tool_version": "synthetic-worker-v1"
+  },
+  "version_source": {
+    "source_sha": "synthetic six-field binding source",
+    "shot_id": "synthetic fixture shot identifier",
+    "script_version": "synthetic-script-v1",
+    "board_version": "实际production_pipeline.plan_id",
+    "predicate_id": "synthetic predicate; contract shape only",
+    "tool_version": "synthetic tool version; contract shape only"
+  }
+}

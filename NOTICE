@@ -1,0 +1,7 @@
+Director Agent third-party notices
+
+This project's original code and documentation are licensed under Apache License 2.0; see LICENSE.
+
+The source snapshot in third_party/hermes is a third-party project retained under its upstream MIT License. Its license is included at third_party/hermes/LICENSE. This snapshot contains local integration changes; consult the source for the exact changes. Hermes remains a separate upstream project and is not relicensed by this repository.
+
+Python packages and other external software retain their respective licenses. Installation and model downloads are sourced from upstream providers where available; users must review and accept applicable terms. No model weights or user-created project assets are included in this repository.

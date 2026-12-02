@@ -1,0 +1,34 @@
+{
+  "classification": "SYNTHETIC ONLY",
+  "historical_private_payloads_included": false,
+  "media_included": false,
+  "model_weights_loaded": false,
+  "gpu_used": false,
+  "purpose": "Offline schema, binding, completeness and numeric-receipt contract tests. Synthetic values do not constitute production media evidence.",
+  "files": [
+    {
+      "fixture": "sc1_recheck.json",
+      "source_payload_sha256": "00585b6c020f7c957ff83b946962dae122f75902218721ad99f2583385c532ca"
+    },
+    {
+      "fixture": "window-00.json",
+      "source_payload_sha256": "e8f249744d35c82ff027a3a8fe16af7d528f99cb8523ed53402cae4df88538c0"
+    },
+    {
+      "fixture": "window-12.json",
+      "source_payload_sha256": "7426e88a52f1bd529387d2725fe14a9d208f420deeac789ca1b22599e48897ae"
+    },
+    {
+      "fixture": "window-24.json",
+      "source_payload_sha256": "e3af430ca08bec35b15a357e32ed45a3731a87fa063176be8af4854c00b1f5fd"
+    },
+    {
+      "fixture": "window-36.json",
+      "source_payload_sha256": "b33eea00fbe00a83c92fd85d3494001ce45499e7dace79771d2caf5a7e9c7b10"
+    },
+    {
+      "fixture": "sc3_audio_measurement.json",
+      "source_payload_sha256": "d1d142304fd927914176d6ff6ec6c0b0b250647e01f3346a7997c8be008162d8"
+    }
+  ]
+}

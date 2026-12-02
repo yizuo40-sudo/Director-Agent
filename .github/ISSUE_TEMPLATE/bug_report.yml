@@ -1,0 +1,52 @@
+name: Bug report / 问题反馈
+description: Report an installation or product issue / 反馈安装或产品问题
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private media, API keys, access tokens, or unredacted personal paths. / 请勿提交私人素材、API 密钥、访问令牌或未脱敏的个人路径。
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows 版本
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and VRAM / 显卡与显存
+      placeholder: RTX 3090, 24 GB; or CPU only
+    validations:
+      required: true
+  - type: input
+    id: memory
+    attributes:
+      label: System memory / 内存
+      placeholder: 64 GB
+  - type: dropdown
+    id: install_mode
+    attributes:
+      label: Installation mode / 安装方式
+      options:
+        - Agent only / 仅 Agent
+        - Workbench already installed / 已有 Workbench
+        - Combined Studio package / 联合安装包
+        - Existing environment reuse / 复用已有环境
+        - Fresh installation / 全新安装
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / 问题描述
+      description: Include steps, expected behavior, observed behavior, and redacted error text.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs / 脱敏日志
+      description: Remove usernames, private paths, tokens, and project names first.

@@ -1,0 +1,72 @@
+{
+  "run_id": "synthetic-run-rejection-001",
+  "session_id": "synthetic-session-rejection-001",
+  "note": "Synthetic refusal fixture for unit tests; contains no production conversation or asset references.",
+  "consecutive_rejected_calls": [
+    {
+      "tool": "skills_read",
+      "arguments": "{\"id\":\"managed:example-handbook\"}",
+      "error": "ApprovalError: managed_skill_disabled_or_unapproved:approval_missing",
+      "tool_call_id": "call-synthetic-01",
+      "dialogue_index": 1,
+      "receipt_content_sha256": "8456d6d1b79e83b23f1890a97e7ca4c9499852eb0694c410bc56d556bc81faf7"
+    },
+    {
+      "tool": "skills_read",
+      "arguments": "{\"id\":\"managed:example-handbook\"}",
+      "error": "ApprovalError: managed_skill_disabled_or_unapproved:approval_missing",
+      "tool_call_id": "call-synthetic-02",
+      "dialogue_index": 2,
+      "receipt_content_sha256": "8456d6d1b79e83b23f1890a97e7ca4c9499852eb0694c410bc56d556bc81faf7"
+    },
+    {
+      "tool": "skills_read",
+      "arguments": "{\"id\":\"managed:example-handbook\"}",
+      "error": "ApprovalError: managed_skill_disabled_or_unapproved:approval_missing",
+      "tool_call_id": "call-synthetic-03",
+      "dialogue_index": 3,
+      "receipt_content_sha256": "8456d6d1b79e83b23f1890a97e7ca4c9499852eb0694c410bc56d556bc81faf7"
+    },
+    {
+      "tool": "skills_read",
+      "arguments": "{\"id\":\"managed:example-handbook\"}",
+      "error": "ApprovalError: managed_skill_disabled_or_unapproved:approval_missing",
+      "tool_call_id": "call-synthetic-04",
+      "dialogue_index": 4,
+      "receipt_content_sha256": "8456d6d1b79e83b23f1890a97e7ca4c9499852eb0694c410bc56d556bc81faf7"
+    },
+    {
+      "tool": "skills_read",
+      "arguments": "{\"id\":\"managed:example-handbook\"}",
+      "error": "ApprovalError: managed_skill_disabled_or_unapproved:approval_missing",
+      "tool_call_id": "call-synthetic-05",
+      "dialogue_index": 5,
+      "receipt_content_sha256": "8456d6d1b79e83b23f1890a97e7ca4c9499852eb0694c410bc56d556bc81faf7"
+    }
+  ],
+  "total_consecutive_rejections": 5,
+  "run_six_field_context": {
+    "source_sha": "a0d99ce59f8db6e704ed85aa6c9107069e492b399fc5f6add77bea659b3c5fbb",
+    "shot_id": "unknown",
+    "script_version": "unknown",
+    "board_version": "unknown",
+    "predicate_id": "unknown",
+    "tool_version": {
+      "director_source_sha256": {
+        "synthetic_fixture": "a0d99ce59f8db6e704ed85aa6c9107069e492b399fc5f6add77bea659b3c5fbb"
+      },
+      "model": "synthetic-test-model",
+      "python": "3.14.7"
+    }
+  },
+  "six_field_sources": {
+    "source_sha": "synthetic fixture digest; not a production source or media hash",
+    "shot_id": "unknown (synthetic test; no production task)",
+    "script_version": "unknown (synthetic test; no production task)",
+    "board_version": "unknown (synthetic test; no production task)",
+    "predicate_id": "unknown (synthetic test; no production task)",
+    "tool_version": "synthetic unit-test metadata"
+  },
+  "binding_availability": "synthetic test fixture; no production binding",
+  "provenance": "Generated locally from this test definition; no production logs, chats, assets, or memory used."
+}

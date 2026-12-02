@@ -1,0 +1,8 @@
+{
+  "fixture": "blind_package",
+  "classification": "fully synthetic",
+  "historical_private_data_included": false,
+  "media_included": false,
+  "reviewer_attestations_are_fixture_values_only": true,
+  "purpose": "Exercise import, validation, grouping, aggregate recomputation, and fail-closed binding behavior without private material."
+}

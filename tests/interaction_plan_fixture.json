@@ -1,0 +1,16 @@
+{
+  "fixture_classification": "synthetic",
+  "historical_plan_or_private_media_included": false,
+  "purpose": "Exercise explicit interaction contradiction and delivery waiver issue detection.",
+  "arguments": {
+    "shots": [
+      {
+        "start_state": "Synthetic actor is slumped face-down on a desk.",
+        "action": "A synthetic phone drops and hits the actor's face."
+      }
+    ]
+  },
+  "check": {
+    "next_step": "Audio unverified but does not block final delivery."
+  }
+}

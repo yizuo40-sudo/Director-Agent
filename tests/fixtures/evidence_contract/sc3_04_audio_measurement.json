@@ -1,0 +1,601 @@
+{
+  "binding": {
+    "source_sha": "270c0d536da1e328c882cda409fc95a131d86851b817f538836313cad3b9ed03",
+    "shot_id": "SC3-04",
+    "script_version": "synthetic-script-v1",
+    "board_version": "synthetic-board-v1",
+    "predicate_id": "synthetic-inspection-v1",
+    "tool_version": "synthetic-worker-v1"
+  },
+  "current_asset_id": "a11d10a5",
+  "decoded_pcm": {
+    "sample_rate": 32000,
+    "channels": 2,
+    "sample_frames": 98304,
+    "sha256": "d0667735add5bb7b10626f82dcdcbd1791d782386435d267423781bba50e0989",
+    "duration_s": 3.072
+  },
+  "streams": {
+    "container_duration_s": 3.0
+  },
+  "decode_frames": [
+    {
+      "index": 0,
+      "pts": 0,
+      "time_base": "1/32000",
+      "time_s": 0.0,
+      "samples": 49152
+    },
+    {
+      "index": 1,
+      "pts": 49152,
+      "time_base": "1/32000",
+      "time_s": 1.536,
+      "samples": 49152
+    }
+  ],
+  "bins": [
+    {
+      "start_s": 0.0,
+      "end_s": 0.1,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.1,
+      "end_s": 0.2,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.2,
+      "end_s": 0.30000000000000004,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.30000000000000004,
+      "end_s": 0.4,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.4,
+      "end_s": 0.5,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.5,
+      "end_s": 0.6000000000000001,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.6000000000000001,
+      "end_s": 0.7000000000000001,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.7000000000000001,
+      "end_s": 0.8,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.8,
+      "end_s": 0.9,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 0.9,
+      "end_s": 1.0,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.0,
+      "end_s": 1.1,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.1,
+      "end_s": 1.2000000000000002,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.2000000000000002,
+      "end_s": 1.3,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.3,
+      "end_s": 1.4000000000000001,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.4000000000000001,
+      "end_s": 1.5,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.5,
+      "end_s": 1.59825,
+      "rms_dbfs": -5.0,
+      "peak_dbfs": -2.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -5.0,
+          "peak_dbfs": -2.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -5.0,
+          "peak_dbfs": -2.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.59825,
+      "end_s": 1.6965,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.6965,
+      "end_s": 1.79475,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.79475,
+      "end_s": 1.893,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.893,
+      "end_s": 1.99125,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 1.99125,
+      "end_s": 2.0895,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.0895,
+      "end_s": 2.1877500000000003,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.1877500000000003,
+      "end_s": 2.286,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.286,
+      "end_s": 2.3842499999999998,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.3842499999999998,
+      "end_s": 2.4825,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.4825,
+      "end_s": 2.58075,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.58075,
+      "end_s": 2.6790000000000003,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.6790000000000003,
+      "end_s": 2.77725,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.77725,
+      "end_s": 2.8755,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.8755,
+      "end_s": 2.97375,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    },
+    {
+      "start_s": 2.97375,
+      "end_s": 3.072,
+      "rms_dbfs": -40.0,
+      "peak_dbfs": -30.0,
+      "per_channel": [
+        {
+          "channel": 0,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        },
+        {
+          "channel": 1,
+          "rms_dbfs": -40.0,
+          "peak_dbfs": -30.0
+        }
+      ]
+    }
+  ],
+  "rms_dbfs": -19.909516471508304,
+  "peak_dbfs": -2.0,
+  "quality": "unknown",
+  "scope": "Synthetic decoded PCM measurement; no real media or review data."
+}

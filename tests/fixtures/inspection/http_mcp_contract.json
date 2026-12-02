@@ -1,0 +1,10 @@
+{
+  "fixture_classification": "synthetic MCP contract fixture; not captured live service data",
+  "tools": [
+    {
+      "name": "inspect_asset_video",
+      "idSchema": {"type": "object", "properties": {"id": {"type": "string"}}, "required": ["id"]},
+      "readOnly": true
+    }
+  ]
+}

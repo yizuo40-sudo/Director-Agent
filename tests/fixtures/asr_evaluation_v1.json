@@ -1,0 +1,18 @@
+{
+  "provenance": {
+    "script_text_source": "synthetic ASR unit-test fixture",
+    "script_text": "Synthetic ASR reference phrase.",
+    "historical_versions_source": "synthetic fixture",
+    "timing_and_waveform": "synthetic test data; no user voice or real ASR output",
+    "quality": "unknown",
+    "reference_voice_audio_in_package": false,
+    "real_ASR_executed": false
+  },
+  "shot_id": "SYNTH-01",
+  "script_version": "synthetic-script-v1",
+  "board_version": "synthetic-board-v1",
+  "text": "没做过，但看过。",
+  "target_start_seconds": 1,
+  "target_end_seconds": 2,
+  "synthetic_duration_seconds": 3
+}

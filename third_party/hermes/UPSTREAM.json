@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/NousResearch/hermes-agent",
+  "commit": "28e6496a5e3adfea57bebfc9571b981bff378523",
+  "license": "MIT",
+  "declared_original_source_archive_sha256": "D6A6E5F2D6A8DF72927B29F6B36544296773214F954D199AAC1105B0DA993B62",
+  "declared_archive_hash_status": "UNVERIFIED: original archive bytes/format were not retained; current official codeload archive has a different digest",
+  "verified_codeload_archive_url": "https://codeload.github.com/NousResearch/hermes-agent/tar.gz/28e6496a5e3adfea57bebfc9571b981bff378523",
+  "verified_codeload_archive_bytes": 74172847,
+  "verified_codeload_archive_sha256": "89a1b22bad9df73e88239746df5b1568eedac3942cd3f1f57c151bfecd12cbe1",
+  "comparison": "Compared the vendored Hermes package snapshot against a clean checkout of the pinned commit. Raw SHA differs on 72 files; all 72 become byte-identical after CRLF/LF normalization; no normalized content delta found.",
+  "candidate_package_files_compared": 3856,
+  "identical_raw_file_hashes": 3778,
+  "line_ending_only_differences": 72,
+  "normalized_content_differences": 0,
+  "candidate_only_generated_egg_info_files": 6,
+  "comparison_scope": "Vendored Python package snapshot, not the complete Hermes Git repository; excluded upstream tests, website, desktop/UI, contributor metadata and build-only trees are not claimed as part of the runtime snapshot.",
+  "note": "Director Agent V2 application code is outside third_party/hermes."
+}

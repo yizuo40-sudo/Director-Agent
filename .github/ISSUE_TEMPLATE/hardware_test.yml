@@ -1,0 +1,51 @@
+name: Hardware and creative test / 硬件与创作测试
+description: Share a reproducible installation or creative test / 分享可复现的安装或创作测试
+title: "[Test] "
+labels: ["external-test", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share only content you have permission to publish. Do not upload private projects, API keys, access tokens, or identifying media. / 仅分享你有权公开的内容；请勿上传私人项目、密钥、令牌或可识别个人的素材。
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows 版本
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and VRAM / 显卡与显存
+    validations:
+      required: true
+  - type: input
+    id: memory
+    attributes:
+      label: System memory / 内存
+    validations:
+      required: true
+  - type: dropdown
+    id: models
+    attributes:
+      label: Test type / 测试类型
+      options:
+        - Installer only / 仅安装器
+        - Existing model reuse / 复用已有模型
+        - Fresh model download / 全新下载模型
+        - CPU workflow / CPU 工作流
+        - GPU generation / GPU 生成
+        - Agent and Workbench connection / Agent 与工作台连接
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Steps and result / 步骤与结果
+      description: Record selected components, observed status, time, and any error. State clearly whether a real GPU generation was completed.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggestions / 改进建议
