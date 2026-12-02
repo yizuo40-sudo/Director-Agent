@@ -1,0 +1,23 @@
+{
+  "schema": "director-component-manifest-v1",
+  "components": [
+    {
+      "id": "blender-windows-x64-5.2.3",
+      "name": "blender-5.2.3-windows-x64.zip",
+      "component_type": "3d-renderer",
+      "install_root": "program",
+      "version": "5.2.3",
+      "download_url": "https://download.blender.org/release/Blender5.2/blender-5.2.3-windows-x64.zip",
+      "size_bytes": 405839452,
+      "sha256": "723f08a4401502561eb763cdeacf8745b31e5f3f154d287d3830d97cf75dc2fb",
+      "install_relative_path": "downloads\\blender-5.2.3-windows-x64.zip",
+      "license_id": "GPL-2.0-or-later",
+      "license_url": "https://www.blender.org/about/license/",
+      "license_acceptance_required": false,
+      "required_by_default": false,
+      "hardware_profiles": ["CPU-capable", "RTX3090-24GB", "RTX5070Ti-16GB"],
+      "status": "official_release_checksum_file_verified_against_archive;extraction_and_version_smoke_pending",
+      "source": "Blender Foundation official Windows x64 portable archive"
+    }
+  ]
+}

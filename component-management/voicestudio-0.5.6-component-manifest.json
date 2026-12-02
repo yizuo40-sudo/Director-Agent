@@ -1,0 +1,33 @@
+{
+  "schema": "director-component-manifest-v1",
+  "components": [
+    {
+      "id": "voicestudio-electron-windows-x64-0.5.6",
+      "name": "VoiceStudio-Electron-0.5.6-win-x64.exe",
+      "component_type": "voice-and-asr-desktop-app",
+      "install_root": "program",
+      "version": "0.5.6",
+      "download_url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.6/VoiceStudio-Electron-0.5.6-win-x64.exe",
+      "size_bytes": 214447484,
+      "sha256": "3d7ac1d6b54e7854ca7fff4dda838e402d1c5d31acc9656b1838432e29a97624",
+      "install_relative_path": "downloads\\VoiceStudio-Electron-0.5.6-win-x64.exe",
+      "license_id": "AGPL-3.0-only",
+      "license_url": "https://github.com/debpalash/VoiceStudio/blob/v0.5.6/LICENSE-NOTICE.md",
+      "license_acceptance_required": true,
+      "required_by_default": false,
+      "hardware_profiles": [
+        "CPU-capable",
+        "RTX3090-24GB-experimental",
+        "RTX5070Ti-16GB-experimental"
+      ],
+      "status": "official_release_SHA256SUMS_match;Authenticode_NotSigned;GUI_trust_confirmation_required;existing_install_detection_required;TTS_API_and_CPU_generation_NOT_TESTED",
+      "authenticode_status": "NotSigned",
+      "authenticode_policy": "Never suppress or auto-accept Windows trust prompts.",
+      "upstream_source_license": "AGPL-3.0-only",
+      "model_license_notice": "VoiceStudio application: AGPL-3.0-only. OmniVoice code: Apache-2.0. OmniVoice pretrained weights: CC-BY-NC; require separate non-commercial consent. Do not claim the model weights are Apache-2.0.",
+      "source": "debpalash/VoiceStudio official GitHub release v0.5.6",
+      "official_release_checksums_url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.6/SHA256SUMS.txt",
+      "existing_install_policy": "Detect current-user installation and version before launch; reuse supported install, never silently upgrade or overwrite."
+    }
+  ]
+}

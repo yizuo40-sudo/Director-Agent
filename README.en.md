@@ -54,6 +54,20 @@ These are program archives only; they do not include model weights. The main mod
 
 Model weights are not bundled. Check the installer and [component notes](docs/OPTIONAL-MODULES.md) for the status of ComfyUI, Ollama, the director language model, image/video models, FFmpeg, voice, subtitle, and 3D components. A component not marked **Verified** is not ready for production use.
 
+## Component compatibility / 组件兼容概览
+
+| Component | Installer behavior | Manual action / current limit |
+|---|---|---|
+| Dedicated Python runtime | Sets up the project's pinned Python environment; users do not need to install Python themselves. | Agent pins Python 3.14; Workbench pins Python 3.12.14. |
+| ComfyUI, core models and Ollama | The component manager detects/reuses matching files and installs items present in the fixed manifests. | Large model weights download separately; check each component's readiness and license. No clean-PC or GPU production acceptance is claimed. |
+| FFmpeg, ASR and subtitles | Existing paths and manifest-backed components can be checked by the installer. | Verify the displayed component state; media export and recognition quality are not covered by this compatibility table as GPU production acceptance. |
+| VoiceStudio 0.5.6 | Detects existing install or downloads the pinned official installer and opens it visibly. | User completes vendor installation. OmniVoice weights are not fetched by Director setup; accept the model terms in VoiceStudio. API/model readiness is not V4 production-verified. |
+| Blender 5.2.3 portable | Can download the pinned official archive, verify it and detect/reuse a matching executable. | Rendering output is not externally production-accepted. |
+| Hunyuan3D / TripoSG | Detects/reuses or downloads listed assets where source and license gates permit. | Separate Hunyuan Python/PyTorch runtime and archive-specific source integration are not installed automatically; treat 3D generation as not ready until externally validated. |
+| Background removal / other 3D and color tools | Readiness checks report only components that are present or manifest-backed. | Follow the linked upstream instructions; absent or unverified modules require manual setup and must not be treated as ready. |
+
+The installer configures its own application runtime; no system-wide Python installation is required. The product release is `v4.0.0-beta.1`. Internal Python distributions remain `director-agent-v2 0.1.0` and `director-workbench 0.1.0`; those package versions are not the Director Studio release version. See [CHANGELOG.md](CHANGELOG.md) and [OPTIONAL-MODULES.md](docs/OPTIONAL-MODULES.md).
+
 ## Hardware and test status
 
 - Windows x64 is the current installer target. Memory, VRAM, and disk needs vary with the selected model, resolution, and workflow.
@@ -63,6 +77,9 @@ Model weights are not bundled. Check the installer and [component notes](docs/OP
 
 ## Feedback and safety
 
+See the [installation troubleshooting guide](docs/INSTALL-TROUBLESHOOTING.md), [changelog](CHANGELOG.md), and [contribution guide](CONTRIBUTING.md). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md); do not post exploit details in public Issues.
+
+
 Please share installation, hardware compatibility, and creative workflow feedback through [Bug report](https://github.com/yizuo40-sudo/Director-Agent/issues/new?template=bug_report.yml) or [Hardware test report](https://github.com/yizuo40-sudo/Director-Agent/issues/new?template=hardware_test.yml). Share only work you have permission to publish. Do not upload private media, API keys, access tokens, or unredacted logs containing personal paths.
 
 ## License and third-party software
@@ -70,3 +87,6 @@ Please share installation, hardware compatibility, and creative workflow feedbac
 Original project code and documentation are licensed under Apache-2.0; see [`LICENSE`](LICENSE). Third-party components retain their upstream licenses, and model weights and workflows may have additional restrictions. Keep verified third-party notices and licenses; do not bundle unverified models or external assets. Model weights are not included in GitHub core downloads. See [`NOTICE`](NOTICE) for third-party attribution and licensing notes. Untested extensions remain clearly marked in this beta.
 
 Third-party acknowledgements and licensing notes: [`NOTICE`](NOTICE).
+
+
+
