@@ -1,5 +1,7 @@
 # AI 短剧导演 Agent｜Director Agent
 
+[![CPU Core CI](https://github.com/yizuo40-sudo/Director-Agent/actions/workflows/cpu-core-tests.yml/badge.svg?branch=main)](https://github.com/yizuo40-sudo/Director-Agent/actions/workflows/cpu-core-tests.yml)
+
 **用自然语言规划短剧剧本、分镜、人物与镜头，并安排审核、返修和交付。** 面向 AI 短片、AI 短剧与本地视频制作流程的导演 Agent；具体生成能力取决于你配置的模型和工作流。
 
 **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.** · [English](README.en.md)

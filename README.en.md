@@ -1,5 +1,7 @@
 # AI Short-Drama Director Agent | Director Agent
 
+[![CPU Core CI](https://github.com/yizuo40-sudo/Director-Agent/actions/workflows/cpu-core-tests.yml/badge.svg?branch=main)](https://github.com/yizuo40-sudo/Director-Agent/actions/workflows/cpu-core-tests.yml)
+
 **Plan short-film scripts, storyboards, characters, and shots in conversation.** This AI director agent coordinates review, revisions, and delivery through your configured local models and workflows; production readiness depends on those components.
 
 [中文说明](README.md) · **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.**
