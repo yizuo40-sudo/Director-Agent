@@ -1,6 +1,6 @@
-# Director Agent
+# AI 短剧导演 Agent｜Director Agent
 
-**你的私人 AI 导演。** 通过自然语言讨论创意、规划剧本与分镜，并编排人物、场景、镜头、审核、返修和交付。
+**用自然语言规划短剧剧本、分镜、人物与镜头，并安排审核、返修和交付。** 面向 AI 短片、AI 短剧与本地视频制作流程的导演 Agent；具体生成能力取决于你配置的模型和工作流。
 
 **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.** · [English](README.en.md)
 

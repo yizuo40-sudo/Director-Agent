@@ -1,6 +1,6 @@
-# Director Agent
+# AI Short-Drama Director Agent | Director Agent
 
-**Your personal AI director.** Discuss an idea in natural language, then organize script and storyboard planning, cast and scene assets, shot generation, review, revisions, and delivery.
+**Plan short-film scripts, storyboards, characters, and shots in conversation.** This AI director agent coordinates review, revisions, and delivery through your configured local models and workflows; production readiness depends on those components.
 
 [中文说明](README.md) · **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.**
 
